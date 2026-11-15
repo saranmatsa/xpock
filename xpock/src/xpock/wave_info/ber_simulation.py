@@ -22,6 +22,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Optional, Dict, Any, List, Tuple
 import numpy as np
+from scipy.stats import norm
 
 from xpock.wave_info.turbulence import TurbulenceConfig, TurbulenceModel
 from xpock.wave_info.skyrmion_modem import (
@@ -117,7 +118,7 @@ def _ber_confidence_interval(
         return 0.0, 1.0 - (1.0 - alpha) ** (1.0 / n_total_bits)
     if p == 1.0:
         return (1.0 - alpha) ** (1.0 / n_total_bits), 1.0
-    z = 1.959963984540054  # 97.5th percentile of the standard normal
+    z = float(norm.ppf(1.0 - alpha / 2.0))  # computed, not hardcoded
     denom = 1.0 + z**2 / n_total_bits
     center = (p + z**2 / (2.0 * n_total_bits)) / denom
     half = (z / denom) * np.sqrt(
