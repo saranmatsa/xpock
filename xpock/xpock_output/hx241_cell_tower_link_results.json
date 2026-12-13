@@ -1,0 +1,4850 @@
+{
+  "payload": "XPOCK-HX241-CELL-TOWER-SUBSTITUTE",
+  "link": {
+    "wavelength_m": 1.55e-06,
+    "distance_m": 100.0,
+    "n_screens": 5,
+    "seed": 7,
+    "bits_per_symbol": 2,
+    "oam_states": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "results": [
+    {
+      "timestamp": "2026-11-15T16:32:16.530625+00:00",
+      "wavelength_m": 1.55e-06,
+      "distance_m": 100.0,
+      "cn2": 0.0,
+      "n_screens": 5,
+      "seed": 7,
+      "bits_per_symbol": 2,
+      "n_symbols": 132,
+      "payload_bytes": 33,
+      "payload_bits": 264,
+      "total_bits_transmitted": 264,
+      "bit_errors": 0,
+      "symbol_errors": 0,
+      "ber": 0.0,
+      "ser": 0.0,
+      "payload_recovered_bit_exact": true,
+      "per_symbol": [
+        {
+          "symbol": 0,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 1,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 2,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 3,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 4,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 5,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 6,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 7,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 8,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 9,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 10,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 11,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 12,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 13,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 14,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 15,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 16,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 17,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 18,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 19,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 20,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 21,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 22,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 23,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 24,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 25,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 26,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 27,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 28,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 29,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 30,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 31,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 32,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 33,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 34,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 35,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 36,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 37,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 38,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 39,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 40,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 41,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 42,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 43,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 44,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 45,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 46,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 47,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 48,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 49,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 50,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 51,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 52,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 53,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 54,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 55,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 56,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 57,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 58,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 59,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 60,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 61,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 62,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 63,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 64,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 65,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 66,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 67,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 68,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 69,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 70,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 71,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 72,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 73,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 74,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 75,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 76,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 77,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 78,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 79,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 80,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 81,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 82,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 83,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 84,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 85,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 86,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 87,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 88,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 89,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 90,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 91,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 92,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 93,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 94,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 95,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 96,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 97,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 98,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 99,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 100,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 101,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 102,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 103,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 104,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 105,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 106,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 107,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 108,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 109,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 110,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 111,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 112,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 113,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 114,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 115,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 116,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 117,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 118,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 119,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 120,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 121,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 122,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 123,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 124,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 125,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 126,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 127,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 128,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 129,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 130,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 131,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-15T16:32:23.583248+00:00",
+      "wavelength_m": 1.55e-06,
+      "distance_m": 100.0,
+      "cn2": 1e-14,
+      "n_screens": 5,
+      "seed": 7,
+      "bits_per_symbol": 2,
+      "n_symbols": 132,
+      "payload_bytes": 33,
+      "payload_bits": 264,
+      "total_bits_transmitted": 264,
+      "bit_errors": 0,
+      "symbol_errors": 0,
+      "ber": 0.0,
+      "ser": 0.0,
+      "payload_recovered_bit_exact": true,
+      "per_symbol": [
+        {
+          "symbol": 0,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 1,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 2,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 3,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 4,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 5,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 6,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 7,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 8,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 9,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 10,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 11,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 12,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 13,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 14,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 15,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 16,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 17,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 18,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 19,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 20,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 21,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 22,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 23,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 24,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 25,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 26,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 27,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 28,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 29,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 30,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 31,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 32,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 33,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 34,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 35,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 36,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 37,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 38,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 39,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 40,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 41,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 42,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 43,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 44,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 45,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 46,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 47,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 48,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 49,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 50,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 51,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 52,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 53,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 54,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 55,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 56,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 57,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 58,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 59,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 60,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 61,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 62,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 63,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 64,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 65,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 66,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 67,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 68,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 69,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 70,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 71,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 72,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 73,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 74,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 75,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 76,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 77,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 78,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 79,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 80,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 81,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 82,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 83,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 84,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 85,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 86,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 87,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 88,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 89,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 90,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 91,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 92,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 93,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 94,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 95,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 96,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 97,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 98,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 99,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 100,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 101,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 102,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 103,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 104,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 105,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 106,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 107,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 3,
+          "rx_bits": "11",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 108,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 109,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 110,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 111,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 112,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 113,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 114,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 115,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 116,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 117,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 118,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 119,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 120,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 121,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 122,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 123,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 124,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 125,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 126,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 127,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 128,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 129,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 130,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 131,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-15T16:32:27.111373+00:00",
+      "wavelength_m": 1.55e-06,
+      "distance_m": 100.0,
+      "cn2": 1e-13,
+      "n_screens": 5,
+      "seed": 7,
+      "bits_per_symbol": 2,
+      "n_symbols": 132,
+      "payload_bytes": 33,
+      "payload_bits": 264,
+      "total_bits_transmitted": 264,
+      "bit_errors": 61,
+      "symbol_errors": 49,
+      "ber": 0.23106060606060605,
+      "ser": 0.3712121212121212,
+      "payload_recovered_bit_exact": false,
+      "per_symbol": [
+        {
+          "symbol": 0,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 1,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 2,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 3,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 4,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 5,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 6,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 7,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 8,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 9,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 10,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 11,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 12,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 13,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 14,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 15,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 16,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 17,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 18,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 19,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 20,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 21,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 22,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 23,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 24,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 25,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 26,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 27,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 28,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 29,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 30,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 31,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 32,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 33,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 34,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 35,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 36,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 37,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 38,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 39,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 40,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 41,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 42,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 43,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 44,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 45,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 46,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 47,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 48,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 49,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 50,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 51,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 52,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 53,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 54,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 55,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 56,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 57,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 58,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 59,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 60,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 61,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 62,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 63,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 64,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 65,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 66,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 67,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 68,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 69,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 70,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 71,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 72,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 73,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 74,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 75,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 76,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 77,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 78,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 79,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 80,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 81,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 82,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 83,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 84,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 85,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 86,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 87,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 88,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 89,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 90,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 91,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 92,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 93,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 94,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 95,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 96,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 97,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 98,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 99,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 100,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 101,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 102,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 103,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 104,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 105,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 106,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 107,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 2,
+          "rx_bits": "10",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 108,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 109,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 110,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 111,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 112,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 113,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 114,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 115,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 116,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 117,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 118,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 119,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 120,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 121,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 122,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 123,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 124,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 125,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 126,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 127,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 128,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 129,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 130,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 131,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-15T16:32:30.976037+00:00",
+      "wavelength_m": 1.55e-06,
+      "distance_m": 100.0,
+      "cn2": 1e-12,
+      "n_screens": 5,
+      "seed": 7,
+      "bits_per_symbol": 2,
+      "n_symbols": 132,
+      "payload_bytes": 33,
+      "payload_bits": 264,
+      "total_bits_transmitted": 264,
+      "bit_errors": 110,
+      "symbol_errors": 91,
+      "ber": 0.4166666666666667,
+      "ser": 0.6893939393939394,
+      "payload_recovered_bit_exact": false,
+      "per_symbol": [
+        {
+          "symbol": 0,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 1,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 2,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 3,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 4,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 5,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 6,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 7,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 8,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 9,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 10,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 11,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 12,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 13,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 14,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 15,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 16,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 17,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 18,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 19,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 20,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 21,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 22,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 23,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 24,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 25,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 26,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 27,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 28,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 29,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 30,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 31,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 32,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 33,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 34,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 35,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 36,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 37,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 38,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 39,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 40,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 41,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 42,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 43,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 44,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 45,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 46,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 47,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 48,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 49,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 50,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 51,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 52,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 53,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 54,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 55,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 56,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 57,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 58,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 59,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 60,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 61,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 62,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 63,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 64,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 65,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 66,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 67,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 68,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 69,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 70,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 71,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 72,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 73,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 74,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 75,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 76,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 77,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 78,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 79,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 80,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 81,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 82,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 83,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 84,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 1,
+          "rx_bits": "01",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 85,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 86,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 87,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 88,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 89,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 90,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 91,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 92,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 93,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 94,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 95,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 96,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 97,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 98,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 99,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 100,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 101,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 102,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 103,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 104,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 105,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 106,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 107,
+          "tx_charge": 3,
+          "tx_bits": "11",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 2,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 108,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 109,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 110,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 111,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 112,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 113,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 114,
+          "tx_charge": 2,
+          "tx_bits": "10",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 115,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 116,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 117,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 118,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 119,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 120,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 121,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 122,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 123,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 124,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 125,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 126,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 127,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 128,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 129,
+          "tx_charge": 0,
+          "tx_bits": "00",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 0,
+          "symbol_error": 0
+        },
+        {
+          "symbol": 130,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        },
+        {
+          "symbol": 131,
+          "tx_charge": 1,
+          "tx_bits": "01",
+          "rx_charge": 0,
+          "rx_bits": "00",
+          "bit_errors": 1,
+          "symbol_error": 1
+        }
+      ]
+    }
+  ]
+}

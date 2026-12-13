@@ -334,9 +334,20 @@ OAM has BER $\approx 0.46$. At noise $0.3$, SKM degrades to BER $=0.28$
 while intensity remains at BER $=0$. Simple power detection is more robust
 to additive shot noise than topological charge measurement.
 
+\textbf{Polarization preservation:} The degree of polarization (DOP) is
+exactly 1.0 at all turbulence strengths ($C_n^2 \in \{10^{-15}, \dots,
+10^{-11}\}$), confirming that shared phase and amplitude screens preserve
+polarization perfectly in common-channel propagation. This is expected: the
+scalar turbulence model applies identical phase and log-amplitude modulation
+to both Ex and Ey, so the relative phase and amplitude ratio --- and hence
+the Stokes vector --- are unchanged. Real atmospheric turbulence can cause
+birefringent depolarization, which is not captured by our scalar model and
+remains future work (Section~\ref{sec:limitations}).
+
 \textbf{High-trial validation:} At $C_n^2 = 10^{-13}$ with 5,000 trials,
 SKM achieves BER $=0$ with Clopper--Pearson 95\% CI upper bound
-$< 6\times 10^{-4}$. OAM achieves BER $\approx 0.5$.
+$5.99\times 10^{-4}$. OAM achieves BER $\approx 0.47$ (2373/5000 trials,
++95\\% CI upper $4.86\\times 10^{-1}$).
 
 \subsection{8-state constellation comparison}
 
