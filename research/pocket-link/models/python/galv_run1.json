@@ -1,0 +1,56 @@
+{
+  "conditions": {
+    "f_hz": 500000.0,
+    "l_m": 0.5,
+    "a_body_m2": 0.02,
+    "v_tx_v": 1.0,
+    "caps_ctx_crx_pF": 17.708375625600002,
+    "note": "Identical drive for both cases; only contact mechanism differs."
+  },
+  "galvanic_direct_contact": [
+    {
+      "r_contact_ohm": 100.0,
+      "v_rx_uv": 308641.98,
+      "body_current_ua": 3456.79,
+      "safe": false,
+      "detectable_1mv": false
+    },
+    {
+      "r_contact_ohm": 1000.0,
+      "v_rx_uv": 42735.04,
+      "body_current_ua": 478.63,
+      "safe": true,
+      "detectable_1mv": true
+    },
+    {
+      "r_contact_ohm": 10000.0,
+      "v_rx_uv": 4444.44,
+      "body_current_ua": 49.78,
+      "safe": true,
+      "detectable_1mv": true
+    },
+    {
+      "r_contact_ohm": 100000.0,
+      "v_rx_uv": 446.23,
+      "body_current_ua": 5.0,
+      "safe": true,
+      "detectable_1mv": false
+    },
+    {
+      "r_contact_ohm": 1000000.0,
+      "v_rx_uv": 44.64,
+      "body_current_ua": 0.5,
+      "safe": true,
+      "detectable_1mv": false
+    }
+  ],
+  "capacitive_through_clothing": [
+    {
+      "mechanism": "through_cloth_capacitive_HYP03",
+      "v_rx_uv": 62298.87,
+      "body_current_ua": 26.08,
+      "safe": true,
+      "detectable_1mv": true
+    }
+  ]
+}
