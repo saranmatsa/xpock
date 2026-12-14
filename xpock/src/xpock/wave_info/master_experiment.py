@@ -81,6 +81,7 @@ class MasterExperimentConfig:
     validation_cn2_values: Tuple[float, ...] = (0.0, 1.0e-14, 1.0e-12, 1.0e-11)
     validation_distances_m: Tuple[float, ...] = (100.0, 500.0)
     photons_per_symbol: Tuple[float, ...] = (1.0e3, 1.0e4, 1.0e5, 1.0e6)
+    photon_budget_convention: str = "equal_divide"
     validation_trials_per_state: int = 15
     confirmation_trials_per_state: int = 30
     top_k: int = 3
@@ -146,6 +147,8 @@ class MasterExperimentConfig:
             raise ValueError("receiver aperture must fit inside the computational grid")
         if not self.photons_per_symbol or any((not math.isfinite(p)) or p <= 0 for p in self.photons_per_symbol):
             raise ValueError("photon budgets must be non-empty, finite and positive")
+        if self.photon_budget_convention not in ("equal_divide", "skm_3x"):
+            raise ValueError("photon_budget_convention must be 'equal_divide' or 'skm_3x'")
         if not math.isfinite(self.screening_photons) or self.screening_photons <= 0:
             raise ValueError("screening_photons must be finite and positive")
         detector_values = (self.dark_counts_per_polarimeter_pixel,
@@ -553,7 +556,15 @@ def _skm_symbol(spec: CandidateSpec, tx_index: int, cfg: MasterExperimentConfig,
             projection_sum[i] += image
     captured /= n_real
     projection_mean = [p / n_real for p in projection_sum]
-    photons_rx = photons * cfg.optical_efficiency * captured
+    # Photon-budget fairness: under "equal_divide" (default) SKM splits its
+    # total launch budget equally across the 3 analyzer bases (each gets
+    # photons/3), while scalar baselines spend the full budget on one
+    # measurement — penalising SKM in photon-starved regimes. Under "skm_3x"
+    # SKM receives 3x the budget so each basis gets the same photons as a
+    # scalar channel; this isolates whether SKM's receiver structure or the
+    # photon split is responsible for any performance gap.
+    budget_multiplier = 3.0 if cfg.photon_budget_convention == "skm_3x" else 1.0
+    photons_rx = photons * cfg.optical_efficiency * captured * budget_multiplier
     texture_radius = cfg.skyrmion_radius_m * spec.topology_radius_factor
     texture_mask = (X * X + Y * Y) <= (texture_radius + 1.5 * dx) ** 2
     q, valid_fraction = _sample_analyzer_counts(projection_mean, photons_rx, texture_mask, cfg, rng)
