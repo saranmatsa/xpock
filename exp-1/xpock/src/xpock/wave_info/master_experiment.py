@@ -1131,12 +1131,17 @@ def _write_outputs(cfg: MasterExperimentConfig, screening: Sequence[Dict[str, An
                    selected_ids: Sequence[str], confirmation_candidate_id: str) -> Dict[str, str]:
     out = Path(cfg.output_dir)
     out.mkdir(parents=True, exist_ok=True)
-    import scipy
+    try:
+        import scipy
+
+        _scipy_version = scipy.__version__
+    except ImportError:  # scipy optional for version reporting only
+        _scipy_version = None
     (out / "master_experiment.json").write_text(json.dumps({
         "runtime": {
             "python": platform.python_version(),
             "numpy": np.__version__,
-            "scipy": scipy.__version__,
+            "scipy": _scipy_version,
         },
         "configuration": asdict(cfg),
         "candidate_count": len(screening),
