@@ -1,22 +1,16 @@
-numpy>=1.21
-scipy>=1.7
-matplotlib>=3.4
+numpy>=1.24
+scipy>=1.10
+
+[config]
 pyyaml>=6.0
 
-[:python_version < "3.9"]
-dataclasses
-
-[cpp]
-pybind11>=2.10
-
 [dev]
+matplotlib>=3.5
+pyyaml>=6.0
 pytest>=7.0
-pytest-cov>=3.0
-black>=22.0
-flake8>=4.0
-mypy>=0.950
 
-[fortran]
+[test]
+pytest>=7.0
 
-[fortran:sys_platform == "linux" or sys_platform == "darwin"]
-f2py
+[viz]
+matplotlib>=3.5
