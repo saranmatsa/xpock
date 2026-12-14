@@ -1,0 +1,463 @@
+{
+  "constants": {
+    "detection_snr_threshold": 5.0
+  },
+  "repetition": [
+    {
+      "scheme": "repetition(3)",
+      "code_rate": 0.3333333333333333,
+      "raw_ber": 1e-06,
+      "coded_ber": 0.0,
+      "n_trials": 2000,
+      "seed": 21
+    },
+    {
+      "scheme": "repetition(3)",
+      "code_rate": 0.3333333333333333,
+      "raw_ber": 1e-05,
+      "coded_ber": 0.0,
+      "n_trials": 2000,
+      "seed": 21
+    },
+    {
+      "scheme": "repetition(3)",
+      "code_rate": 0.3333333333333333,
+      "raw_ber": 0.0001,
+      "coded_ber": 0.0,
+      "n_trials": 2000,
+      "seed": 21
+    },
+    {
+      "scheme": "repetition(3)",
+      "code_rate": 0.3333333333333333,
+      "raw_ber": 0.0005,
+      "coded_ber": 3.75e-06,
+      "n_trials": 2000,
+      "seed": 21
+    },
+    {
+      "scheme": "repetition(3)",
+      "code_rate": 0.3333333333333333,
+      "raw_ber": 0.001,
+      "coded_ber": 5e-06,
+      "n_trials": 2000,
+      "seed": 21
+    },
+    {
+      "scheme": "repetition(3)",
+      "code_rate": 0.3333333333333333,
+      "raw_ber": 0.005,
+      "coded_ber": 7.5e-05,
+      "n_trials": 2000,
+      "seed": 21
+    },
+    {
+      "scheme": "repetition(3)",
+      "code_rate": 0.3333333333333333,
+      "raw_ber": 0.01,
+      "coded_ber": 0.00028625,
+      "n_trials": 2000,
+      "seed": 21
+    },
+    {
+      "scheme": "repetition(3)",
+      "code_rate": 0.3333333333333333,
+      "raw_ber": 0.05,
+      "coded_ber": 0.00713125,
+      "n_trials": 2000,
+      "seed": 21
+    },
+    {
+      "scheme": "repetition(3)",
+      "code_rate": 0.3333333333333333,
+      "raw_ber": 0.1,
+      "coded_ber": 0.02778625,
+      "n_trials": 2000,
+      "seed": 21
+    }
+  ],
+  "repetition_5": [
+    {
+      "scheme": "repetition(5)",
+      "code_rate": 0.2,
+      "raw_ber": 1e-06,
+      "coded_ber": 0.0,
+      "n_trials": 2000,
+      "seed": 25
+    },
+    {
+      "scheme": "repetition(5)",
+      "code_rate": 0.2,
+      "raw_ber": 1e-05,
+      "coded_ber": 0.0,
+      "n_trials": 2000,
+      "seed": 25
+    },
+    {
+      "scheme": "repetition(5)",
+      "code_rate": 0.2,
+      "raw_ber": 0.0001,
+      "coded_ber": 0.0,
+      "n_trials": 2000,
+      "seed": 25
+    },
+    {
+      "scheme": "repetition(5)",
+      "code_rate": 0.2,
+      "raw_ber": 0.0005,
+      "coded_ber": 0.0,
+      "n_trials": 2000,
+      "seed": 25
+    },
+    {
+      "scheme": "repetition(5)",
+      "code_rate": 0.2,
+      "raw_ber": 0.001,
+      "coded_ber": 0.0,
+      "n_trials": 2000,
+      "seed": 25
+    },
+    {
+      "scheme": "repetition(5)",
+      "code_rate": 0.2,
+      "raw_ber": 0.005,
+      "coded_ber": 1.25e-06,
+      "n_trials": 2000,
+      "seed": 25
+    },
+    {
+      "scheme": "repetition(5)",
+      "code_rate": 0.2,
+      "raw_ber": 0.01,
+      "coded_ber": 8.75e-06,
+      "n_trials": 2000,
+      "seed": 25
+    },
+    {
+      "scheme": "repetition(5)",
+      "code_rate": 0.2,
+      "raw_ber": 0.05,
+      "coded_ber": 0.00113,
+      "n_trials": 2000,
+      "seed": 25
+    },
+    {
+      "scheme": "repetition(5)",
+      "code_rate": 0.2,
+      "raw_ber": 0.1,
+      "coded_ber": 0.00845875,
+      "n_trials": 2000,
+      "seed": 25
+    }
+  ],
+  "hamming74": [
+    {
+      "scheme": "hamming(7,4)",
+      "code_rate": 0.5714285714285714,
+      "raw_ber": 1e-06,
+      "coded_ber": 0.0,
+      "n_trials": 2000,
+      "seed": 22
+    },
+    {
+      "scheme": "hamming(7,4)",
+      "code_rate": 0.5714285714285714,
+      "raw_ber": 1e-05,
+      "coded_ber": 0.0,
+      "n_trials": 2000,
+      "seed": 22
+    },
+    {
+      "scheme": "hamming(7,4)",
+      "code_rate": 0.5714285714285714,
+      "raw_ber": 0.0001,
+      "coded_ber": 0.0,
+      "n_trials": 2000,
+      "seed": 22
+    },
+    {
+      "scheme": "hamming(7,4)",
+      "code_rate": 0.5714285714285714,
+      "raw_ber": 0.0005,
+      "coded_ber": 2.5e-06,
+      "n_trials": 2000,
+      "seed": 22
+    },
+    {
+      "scheme": "hamming(7,4)",
+      "code_rate": 0.5714285714285714,
+      "raw_ber": 0.001,
+      "coded_ber": 1.25e-05,
+      "n_trials": 2000,
+      "seed": 22
+    },
+    {
+      "scheme": "hamming(7,4)",
+      "code_rate": 0.5714285714285714,
+      "raw_ber": 0.005,
+      "coded_ber": 0.00020875,
+      "n_trials": 2000,
+      "seed": 22
+    },
+    {
+      "scheme": "hamming(7,4)",
+      "code_rate": 0.5714285714285714,
+      "raw_ber": 0.01,
+      "coded_ber": 0.000815,
+      "n_trials": 2000,
+      "seed": 22
+    },
+    {
+      "scheme": "hamming(7,4)",
+      "code_rate": 0.5714285714285714,
+      "raw_ber": 0.05,
+      "coded_ber": 0.019275,
+      "n_trials": 2000,
+      "seed": 22
+    },
+    {
+      "scheme": "hamming(7,4)",
+      "code_rate": 0.5714285714285714,
+      "raw_ber": 0.1,
+      "coded_ber": 0.06650375,
+      "n_trials": 2000,
+      "seed": 22
+    }
+  ],
+  "convolutional": [
+    {
+      "scheme": "convolutional(1/2,K=7)",
+      "code_rate": 0.5,
+      "raw_ber": 1e-06,
+      "coded_ber": 0.0,
+      "n_trials": 500,
+      "seed": 23
+    },
+    {
+      "scheme": "convolutional(1/2,K=7)",
+      "code_rate": 0.5,
+      "raw_ber": 1e-05,
+      "coded_ber": 0.0,
+      "n_trials": 500,
+      "seed": 23
+    },
+    {
+      "scheme": "convolutional(1/2,K=7)",
+      "code_rate": 0.5,
+      "raw_ber": 0.0001,
+      "coded_ber": 0.0,
+      "n_trials": 500,
+      "seed": 23
+    },
+    {
+      "scheme": "convolutional(1/2,K=7)",
+      "code_rate": 0.5,
+      "raw_ber": 0.0005,
+      "coded_ber": 0.0,
+      "n_trials": 500,
+      "seed": 23
+    },
+    {
+      "scheme": "convolutional(1/2,K=7)",
+      "code_rate": 0.5,
+      "raw_ber": 0.001,
+      "coded_ber": 0.0,
+      "n_trials": 500,
+      "seed": 23
+    },
+    {
+      "scheme": "convolutional(1/2,K=7)",
+      "code_rate": 0.5,
+      "raw_ber": 0.005,
+      "coded_ber": 0.0,
+      "n_trials": 500,
+      "seed": 23
+    },
+    {
+      "scheme": "convolutional(1/2,K=7)",
+      "code_rate": 0.5,
+      "raw_ber": 0.01,
+      "coded_ber": 0.0,
+      "n_trials": 500,
+      "seed": 23
+    },
+    {
+      "scheme": "convolutional(1/2,K=7)",
+      "code_rate": 0.5,
+      "raw_ber": 0.05,
+      "coded_ber": 0.00213,
+      "n_trials": 500,
+      "seed": 23
+    },
+    {
+      "scheme": "convolutional(1/2,K=7)",
+      "code_rate": 0.5,
+      "raw_ber": 0.1,
+      "coded_ber": 0.07966,
+      "n_trials": 500,
+      "seed": 23
+    }
+  ],
+  "reed_solomon": [
+    {
+      "scheme": "RS(255,223)",
+      "code_rate": 0.8745098039215686,
+      "t_correct": 16,
+      "raw_byte_error_rate": 0.01,
+      "coded_byte_error_rate": 8.185488757162961e-19,
+      "overhead": 0.14349775784753363
+    },
+    {
+      "scheme": "RS(255,223)",
+      "code_rate": 0.8745098039215686,
+      "t_correct": 16,
+      "raw_byte_error_rate": 0.05,
+      "coded_byte_error_rate": 0.14063008510448025,
+      "overhead": 0.14349775784753363
+    },
+    {
+      "scheme": "RS(255,223)",
+      "code_rate": 0.8745098039215686,
+      "t_correct": 16,
+      "raw_byte_error_rate": 0.1,
+      "coded_byte_error_rate": 0.969855413004699,
+      "overhead": 0.14349775784753363
+    },
+    {
+      "scheme": "RS(255,223)",
+      "code_rate": 0.8745098039215686,
+      "t_correct": 16,
+      "raw_byte_error_rate": 0.2,
+      "coded_byte_error_rate": 0.9999999668988558,
+      "overhead": 0.14349775784753363
+    },
+    {
+      "scheme": "RS(255,223)",
+      "code_rate": 0.8745098039215686,
+      "t_correct": 16,
+      "raw_byte_error_rate": 0.3,
+      "coded_byte_error_rate": 0.9999999999999999,
+      "overhead": 0.14349775784753363
+    },
+    {
+      "scheme": "RS(255,128)",
+      "code_rate": 0.5019607843137255,
+      "t_correct": 63,
+      "raw_byte_error_rate": 0.01,
+      "coded_byte_error_rate": 2.96e-322,
+      "overhead": 0.9921875
+    },
+    {
+      "scheme": "RS(255,128)",
+      "code_rate": 0.5019607843137255,
+      "t_correct": 63,
+      "raw_byte_error_rate": 0.05,
+      "coded_byte_error_rate": 1.8263784969167996e-48,
+      "overhead": 0.9921875
+    },
+    {
+      "scheme": "RS(255,128)",
+      "code_rate": 0.5019607843137255,
+      "t_correct": 63,
+      "raw_byte_error_rate": 0.1,
+      "coded_byte_error_rate": 1.0767090770255864e-15,
+      "overhead": 0.9921875
+    },
+    {
+      "scheme": "RS(255,128)",
+      "code_rate": 0.5019607843137255,
+      "t_correct": 63,
+      "raw_byte_error_rate": 0.2,
+      "coded_byte_error_rate": 0.025176620109286365,
+      "overhead": 0.9921875
+    },
+    {
+      "scheme": "RS(255,128)",
+      "code_rate": 0.5019607843137255,
+      "t_correct": 63,
+      "raw_byte_error_rate": 0.3,
+      "coded_byte_error_rate": 0.962174191118315,
+      "overhead": 0.9921875
+    },
+    {
+      "scheme": "RS(64,32)",
+      "code_rate": 0.5,
+      "t_correct": 16,
+      "raw_byte_error_rate": 0.01,
+      "coded_byte_error_rate": 1.2383276982176964e-88,
+      "overhead": 1.0
+    },
+    {
+      "scheme": "RS(64,32)",
+      "code_rate": 0.5,
+      "t_correct": 16,
+      "raw_byte_error_rate": 0.05,
+      "coded_byte_error_rate": 1.191441736303379e-14,
+      "overhead": 1.0
+    },
+    {
+      "scheme": "RS(64,32)",
+      "code_rate": 0.5,
+      "t_correct": 16,
+      "raw_byte_error_rate": 0.1,
+      "coded_byte_error_rate": 1.286305877282996e-05,
+      "overhead": 1.0
+    },
+    {
+      "scheme": "RS(64,32)",
+      "code_rate": 0.5,
+      "t_correct": 16,
+      "raw_byte_error_rate": 0.2,
+      "coded_byte_error_rate": 0.12378945675169446,
+      "overhead": 1.0
+    },
+    {
+      "scheme": "RS(64,32)",
+      "code_rate": 0.5,
+      "t_correct": 16,
+      "raw_byte_error_rate": 0.3,
+      "coded_byte_error_rate": 0.769282319025413,
+      "overhead": 1.0
+    },
+    {
+      "scheme": "RS(32,16)",
+      "code_rate": 0.5,
+      "t_correct": 8,
+      "raw_byte_error_rate": 0.01,
+      "coded_byte_error_rate": 2.2787713227860863e-11,
+      "overhead": 1.0
+    },
+    {
+      "scheme": "RS(32,16)",
+      "code_rate": 0.5,
+      "t_correct": 8,
+      "raw_byte_error_rate": 0.05,
+      "coded_byte_error_rate": 1.9112180872667124e-05,
+      "overhead": 1.0
+    },
+    {
+      "scheme": "RS(32,16)",
+      "code_rate": 0.5,
+      "t_correct": 8,
+      "raw_byte_error_rate": 0.1,
+      "coded_byte_error_rate": 0.0032953808437041613,
+      "overhead": 1.0
+    },
+    {
+      "scheme": "RS(32,16)",
+      "code_rate": 0.5,
+      "t_correct": 8,
+      "raw_byte_error_rate": 0.2,
+      "coded_byte_error_rate": 0.17460468773229262,
+      "overhead": 1.0
+    },
+    {
+      "scheme": "RS(32,16)",
+      "code_rate": 0.5,
+      "t_correct": 8,
+      "raw_byte_error_rate": 0.3,
+      "coded_byte_error_rate": 0.6560209400852378,
+      "overhead": 1.0
+    }
+  ]
+}
