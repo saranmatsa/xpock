@@ -1,0 +1,484 @@
+{
+  "constants": {
+    "MU0_H_per_m": 1.2566370614359173e-06,
+    "earth_field_u_t": 45.0,
+    "earth_field_range_u_t": [
+      25.0,
+      65.0
+    ],
+    "detection_snr_threshold": 5.0,
+    "lra_f0_range_hz": [
+      135.0,
+      235.0
+    ],
+    "lra_q_factor_range": [
+      20.0,
+      60.0
+    ],
+    "mag_specs": {
+      "AK0991x": {
+        "noise_xy_u_t": 0.15,
+        "noise_z_u_t": 0.15,
+        "odr_hz": 100.0,
+        "resolution_u_t_per_lsb": 0.15
+      },
+      "BMM350": {
+        "noise_xy_u_t": 0.19,
+        "noise_z_u_t": 0.45,
+        "odr_hz": 400.0,
+        "resolution_u_t_per_lsb": 0.19
+      },
+      "AK09940A": {
+        "noise_xy_u_t": 0.04,
+        "noise_z_u_t": 0.04,
+        "odr_hz": 2500.0,
+        "resolution_u_t_per_lsb": 0.01
+      }
+    }
+  },
+  "sweep_orientation_seed_11": [
+    {
+      "theta_deg": 0,
+      "theta_rad": 0.0,
+      "snr_db": 35.475,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false,
+      "samples_per_carrier": 2.22
+    },
+    {
+      "theta_deg": 15,
+      "theta_rad": 0.2618,
+      "snr_db": 35.363,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false,
+      "samples_per_carrier": 2.22
+    },
+    {
+      "theta_deg": 30,
+      "theta_rad": 0.5236,
+      "snr_db": 35.024,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false,
+      "samples_per_carrier": 2.22
+    },
+    {
+      "theta_deg": 45,
+      "theta_rad": 0.7854,
+      "snr_db": 34.454,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false,
+      "samples_per_carrier": 2.22
+    },
+    {
+      "theta_deg": 60,
+      "theta_rad": 1.0472,
+      "snr_db": 33.679,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false,
+      "samples_per_carrier": 2.22
+    },
+    {
+      "theta_deg": 75,
+      "theta_rad": 1.309,
+      "snr_db": 32.862,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false,
+      "samples_per_carrier": 2.22
+    },
+    {
+      "theta_deg": 90,
+      "theta_rad": 1.5708,
+      "snr_db": 32.464,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false,
+      "samples_per_carrier": 2.22
+    }
+  ],
+  "sweep_distance_seed_12": [
+    {
+      "d_cm": 1.0,
+      "snr_db": 49.788,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "d_cm": 2.0,
+      "snr_db": 40.757,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "d_cm": 3.0,
+      "snr_db": 35.475,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "d_cm": 4.0,
+      "snr_db": 31.726,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "d_cm": 5.0,
+      "snr_db": 28.819,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "d_cm": 6.0,
+      "snr_db": 26.444,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "d_cm": 8.0,
+      "snr_db": 22.695,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "d_cm": 10.0,
+      "snr_db": 19.788,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    }
+  ],
+  "sweep_magnetometer_seed_13": [
+    {
+      "magnetometer": "AK0991x",
+      "odr_hz": 100.0,
+      "noise_u_t": 0.15,
+      "snr_db": 36.501,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": true,
+      "samples_per_carrier": 0.56
+    },
+    {
+      "magnetometer": "BMM350",
+      "odr_hz": 400.0,
+      "noise_u_t": 0.19,
+      "snr_db": 35.475,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false,
+      "samples_per_carrier": 2.22
+    },
+    {
+      "magnetometer": "AK09940A",
+      "odr_hz": 2500.0,
+      "noise_u_t": 0.04,
+      "snr_db": 42.241,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false,
+      "samples_per_carrier": 13.89
+    }
+  ],
+  "sweep_lra_params_seed_14": [
+    {
+      "n_turns": 50,
+      "radius_mm": 3.0,
+      "current_ma": 100.0,
+      "snr_db": 23.433,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 50,
+      "radius_mm": 3.0,
+      "current_ma": 200.0,
+      "snr_db": 26.444,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 50,
+      "radius_mm": 3.0,
+      "current_ma": 400.0,
+      "snr_db": 29.454,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 50,
+      "radius_mm": 6.0,
+      "current_ma": 100.0,
+      "snr_db": 29.454,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 50,
+      "radius_mm": 6.0,
+      "current_ma": 200.0,
+      "snr_db": 32.464,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 50,
+      "radius_mm": 6.0,
+      "current_ma": 400.0,
+      "snr_db": 35.475,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 50,
+      "radius_mm": 10.0,
+      "current_ma": 100.0,
+      "snr_db": 33.891,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 50,
+      "radius_mm": 10.0,
+      "current_ma": 200.0,
+      "snr_db": 36.901,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 50,
+      "radius_mm": 10.0,
+      "current_ma": 400.0,
+      "snr_db": 39.912,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 100,
+      "radius_mm": 3.0,
+      "current_ma": 100.0,
+      "snr_db": 26.444,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 100,
+      "radius_mm": 3.0,
+      "current_ma": 200.0,
+      "snr_db": 29.454,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 100,
+      "radius_mm": 3.0,
+      "current_ma": 400.0,
+      "snr_db": 32.464,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 100,
+      "radius_mm": 6.0,
+      "current_ma": 100.0,
+      "snr_db": 32.464,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 100,
+      "radius_mm": 6.0,
+      "current_ma": 200.0,
+      "snr_db": 35.475,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 100,
+      "radius_mm": 6.0,
+      "current_ma": 400.0,
+      "snr_db": 38.485,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 100,
+      "radius_mm": 10.0,
+      "current_ma": 100.0,
+      "snr_db": 36.901,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 100,
+      "radius_mm": 10.0,
+      "current_ma": 200.0,
+      "snr_db": 39.912,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 100,
+      "radius_mm": 10.0,
+      "current_ma": 400.0,
+      "snr_db": 42.922,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 200,
+      "radius_mm": 3.0,
+      "current_ma": 100.0,
+      "snr_db": 29.454,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 200,
+      "radius_mm": 3.0,
+      "current_ma": 200.0,
+      "snr_db": 32.464,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 200,
+      "radius_mm": 3.0,
+      "current_ma": 400.0,
+      "snr_db": 35.475,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 200,
+      "radius_mm": 6.0,
+      "current_ma": 100.0,
+      "snr_db": 35.475,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 200,
+      "radius_mm": 6.0,
+      "current_ma": 200.0,
+      "snr_db": 38.485,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 200,
+      "radius_mm": 6.0,
+      "current_ma": 400.0,
+      "snr_db": 41.495,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 200,
+      "radius_mm": 10.0,
+      "current_ma": 100.0,
+      "snr_db": 39.912,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 200,
+      "radius_mm": 10.0,
+      "current_ma": 200.0,
+      "snr_db": 42.922,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    },
+    {
+      "n_turns": 200,
+      "radius_mm": 10.0,
+      "current_ma": 400.0,
+      "snr_db": 45.932,
+      "ber": 0.0,
+      "errors": 0,
+      "n_bits": 300,
+      "carrier_aliased": false
+    }
+  ]
+}
