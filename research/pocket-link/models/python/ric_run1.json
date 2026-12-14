@@ -1,0 +1,269 @@
+{
+  "constants": {
+    "MU0_H_per_m": 1.2566370614359173e-06,
+    "earth_field_u_t": 45.0,
+    "detection_snr_threshold_db": 5.0,
+    "lra_inductance_uh": [
+      10.0,
+      100.0
+    ],
+    "lra_resistance_ohm": [
+      1.0,
+      10.0
+    ],
+    "lra_q_range": [
+      20.0,
+      60.0
+    ],
+    "rx_coil_inductance_uh": [
+      1.0,
+      200.0
+    ],
+    "rx_coil_q_range": [
+      10.0,
+      100.0
+    ],
+    "f0_range_hz": [
+      135.0,
+      235.0
+    ],
+    "current_range_ma": [
+      50.0,
+      400.0
+    ],
+    "rx_noise_u_t": 0.04
+  },
+  "sweep_q": [
+    {
+      "q_tx": 20.0,
+      "q_rx": 10.0,
+      "current_ma": 200.0,
+      "max_range_m": 0.1599,
+      "max_range_cm": 15.99,
+      "enhancement_at_3cm": 0.931,
+      "b_dipole_u_t_at_3cm": 3703.703704,
+      "b_eff_u_t_at_3cm": 3446.352691,
+      "snr_db_at_3cm": 49.35,
+      "coupling_k_at_3cm": 0.065797,
+      "detectable_at_3cm": true
+    },
+    {
+      "q_tx": 20.0,
+      "q_rx": 50.0,
+      "current_ma": 200.0,
+      "max_range_m": 0.1599,
+      "max_range_cm": 15.99,
+      "enhancement_at_3cm": 2.081,
+      "b_dipole_u_t_at_3cm": 3703.703704,
+      "b_eff_u_t_at_3cm": 7706.278892,
+      "snr_db_at_3cm": 52.85,
+      "coupling_k_at_3cm": 0.065797,
+      "detectable_at_3cm": true
+    },
+    {
+      "q_tx": 20.0,
+      "q_rx": 100.0,
+      "current_ma": 200.0,
+      "max_range_m": 0.1599,
+      "max_range_cm": 15.99,
+      "enhancement_at_3cm": 2.943,
+      "b_dipole_u_t_at_3cm": 3703.703704,
+      "b_eff_u_t_at_3cm": 10898.324124,
+      "snr_db_at_3cm": 54.35,
+      "coupling_k_at_3cm": 0.065797,
+      "detectable_at_3cm": true
+    },
+    {
+      "q_tx": 40.0,
+      "q_rx": 10.0,
+      "current_ma": 200.0,
+      "max_range_m": 0.1599,
+      "max_range_cm": 15.99,
+      "enhancement_at_3cm": 1.316,
+      "b_dipole_u_t_at_3cm": 3703.703704,
+      "b_eff_u_t_at_3cm": 4873.878717,
+      "snr_db_at_3cm": 50.86,
+      "coupling_k_at_3cm": 0.065797,
+      "detectable_at_3cm": true
+    },
+    {
+      "q_tx": 40.0,
+      "q_rx": 50.0,
+      "current_ma": 200.0,
+      "max_range_m": 0.1599,
+      "max_range_cm": 15.99,
+      "enhancement_at_3cm": 2.943,
+      "b_dipole_u_t_at_3cm": 3703.703704,
+      "b_eff_u_t_at_3cm": 10898.324124,
+      "snr_db_at_3cm": 54.35,
+      "coupling_k_at_3cm": 0.065797,
+      "detectable_at_3cm": true
+    },
+    {
+      "q_tx": 40.0,
+      "q_rx": 100.0,
+      "current_ma": 200.0,
+      "max_range_m": 0.2099,
+      "max_range_cm": 20.99,
+      "enhancement_at_3cm": 4.161,
+      "b_dipole_u_t_at_3cm": 3703.703704,
+      "b_eff_u_t_at_3cm": 15412.557784,
+      "snr_db_at_3cm": 55.86,
+      "coupling_k_at_3cm": 0.065797,
+      "detectable_at_3cm": true
+    },
+    {
+      "q_tx": 60.0,
+      "q_rx": 10.0,
+      "current_ma": 200.0,
+      "max_range_m": 0.1599,
+      "max_range_cm": 15.99,
+      "enhancement_at_3cm": 1.612,
+      "b_dipole_u_t_at_3cm": 3703.703704,
+      "b_eff_u_t_at_3cm": 5969.257962,
+      "snr_db_at_3cm": 51.74,
+      "coupling_k_at_3cm": 0.065797,
+      "detectable_at_3cm": true
+    },
+    {
+      "q_tx": 60.0,
+      "q_rx": 50.0,
+      "current_ma": 200.0,
+      "max_range_m": 0.1599,
+      "max_range_cm": 15.99,
+      "enhancement_at_3cm": 3.604,
+      "b_dipole_u_t_at_3cm": 3703.703704,
+      "b_eff_u_t_at_3cm": 13347.666578,
+      "snr_db_at_3cm": 55.23,
+      "coupling_k_at_3cm": 0.065797,
+      "detectable_at_3cm": true
+    },
+    {
+      "q_tx": 60.0,
+      "q_rx": 100.0,
+      "current_ma": 200.0,
+      "max_range_m": 0.2099,
+      "max_range_cm": 20.99,
+      "enhancement_at_3cm": 5.097,
+      "b_dipole_u_t_at_3cm": 3703.703704,
+      "b_eff_u_t_at_3cm": 18876.451101,
+      "snr_db_at_3cm": 56.74,
+      "coupling_k_at_3cm": 0.065797,
+      "detectable_at_3cm": true
+    }
+  ],
+  "sweep_distance": [
+    {
+      "distance_cm": 1.0,
+      "b_dipole_u_t": 100000.0,
+      "b_eff_u_t": 6324555.32033676,
+      "enhancement": 63.2456,
+      "snr_db": 81.99,
+      "detectable": true,
+      "coupling_k": 1.0
+    },
+    {
+      "distance_cm": 2.0,
+      "b_dipole_u_t": 12500.0,
+      "b_eff_u_t": 175558.66600649,
+      "enhancement": 14.0447,
+      "snr_db": 66.42,
+      "detectable": true,
+      "coupling_k": 0.2220661
+    },
+    {
+      "distance_cm": 3.0,
+      "b_dipole_u_t": 3703.7037037,
+      "b_eff_u_t": 15412.55778383,
+      "enhancement": 4.1614,
+      "snr_db": 55.86,
+      "detectable": true,
+      "coupling_k": 0.06579736
+    },
+    {
+      "distance_cm": 5.0,
+      "b_dipole_u_t": 800.0,
+      "b_eff_u_t": 719.08829596,
+      "enhancement": 0.8989,
+      "snr_db": 42.55,
+      "detectable": true,
+      "coupling_k": 0.01421223
+    },
+    {
+      "distance_cm": 8.0,
+      "b_dipole_u_t": 195.3125,
+      "b_eff_u_t": 42.86100244,
+      "enhancement": 0.2194,
+      "snr_db": 30.3,
+      "detectable": true,
+      "coupling_k": 0.00346978
+    },
+    {
+      "distance_cm": 10.0,
+      "b_dipole_u_t": 100.0,
+      "b_eff_u_t": 11.23575462,
+      "enhancement": 0.1124,
+      "snr_db": 24.49,
+      "detectable": true,
+      "coupling_k": 0.00177653
+    },
+    {
+      "distance_cm": 15.0,
+      "b_dipole_u_t": 29.62962963,
+      "b_eff_u_t": 0.9864037,
+      "enhancement": 0.0333,
+      "snr_db": 13.92,
+      "detectable": true,
+      "coupling_k": 0.00052638
+    },
+    {
+      "distance_cm": 20.0,
+      "b_dipole_u_t": 12.5,
+      "b_eff_u_t": 0.17555867,
+      "enhancement": 0.014,
+      "snr_db": 6.42,
+      "detectable": true,
+      "coupling_k": 0.00022207
+    },
+    {
+      "distance_cm": 30.0,
+      "b_dipole_u_t": 3.7037037,
+      "b_eff_u_t": 0.01541256,
+      "enhancement": 0.0042,
+      "snr_db": -4.14,
+      "detectable": false,
+      "coupling_k": 6.58e-05
+    },
+    {
+      "distance_cm": 50.0,
+      "b_dipole_u_t": 0.8,
+      "b_eff_u_t": 0.00071909,
+      "enhancement": 0.0009,
+      "snr_db": -17.45,
+      "detectable": false,
+      "coupling_k": 1.421e-05
+    }
+  ],
+  "sweep_current": [
+    {
+      "current_ma": 50.0,
+      "max_range_m": 0.1599,
+      "max_range_cm": 15.99
+    },
+    {
+      "current_ma": 100.0,
+      "max_range_m": 0.1599,
+      "max_range_cm": 15.99
+    },
+    {
+      "current_ma": 200.0,
+      "max_range_m": 0.2099,
+      "max_range_cm": 20.99
+    },
+    {
+      "current_ma": 400.0,
+      "max_range_m": 0.2099,
+      "max_range_cm": 20.99
+    }
+  ]
+}
