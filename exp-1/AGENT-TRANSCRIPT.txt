@@ -1,0 +1,116 @@
+The master experiment is designed around six search factors and five communication methods:
+
+| Search area       | What gets varied                                              |
+| ----------------- | ------------------------------------------------------------- |
+| Spatial structure | Gaussian, Hermite–Gaussian, Laguerre–Gaussian, super-Gaussian |
+| Phase             | Flat, tilted, defocused                                       |
+| Amplitude         | Untapered and raised-cosine apodization                       |
+| Coherence         | Coherent and two partial-coherence models                     |
+| Polarization      | Three global polarization-basis rotations                     |
+| Topology          | Three skyrmion radii                                          |
+
+That produces **648 candidate SKM configurations**. The comparisons include SKM, canonical Laguerre–Gaussian OAM, profile-matched OAM, intensity modulation and four-slot PPM.
+
+The key experimental safeguard is that the SKM receiver reconstructs polarization from simulated photon-count measurements. It does not get to inspect the transmitted complex electric-field arrays to recover the message.
+
+Implementation packaged
+
+I've built the master experiment as a new XPOCK module, with a runner, tests and a detailed scientific protocol.
+
+## **1. Get the implementation**
+
+**XPOCK Master Experiment Bundle**
+
+Complete repository overlay · ZIP · 32 KB
+
+Ready
+
+Download the complete bundle⁠
+
+Individual files:
+
+Experiment engine — Python⁠
+
+Experiment runner⁠
+
+Test suite⁠
+
+Full scientific protocol⁠
+
+## **2. What the experiment actually does**
+
+The experiment has three stages.
+
+1. **Stage 1 — Discover**
+
+   Screen all 648 SKM configurations. Use common turbulence realizations and record performance for every configuration.
+
+   Analyze individual factors and all 15 two-factor interaction groups.
+2. **Stage 2 — Challenge**
+
+   Select a diverse shortlist and test it against the other communication methods under held-out conditions.
+
+   Rank SKM configurations primarily by symbol error rate, then worst-case error and mutual information.
+3. **Stage 3 — Independent confirmation**
+
+   Repeat the selected configuration with new random seeds. Compare its performance against all four references.
+
+   This stage cannot change the winning SKM configuration after seeing its results.
+
+## **3. What it measures**
+
+The output includes:
+
+- BER and SER with 95% confidence intervals.
+- Mutual information and bootstrap intervals.
+- Paired comparisons using identical channel realizations.
+- Photon-counting receiver measurements.
+- Turbulence and scintillation sensitivity.
+- Confusion matrices and erasure rates.
+- Topological charge grid convergence.
+- Factor effects and factor interactions.
+- Independent method ranking.
+
+The main result files will include `method_ranking.csv`, `confirmation.csv`, `paired_comparisons.csv`, `factor_interactions.csv` and `MASTER_EXPERIMENT_REPORT.md`.
+
+**Importantly, the ranking is not predetermined.** PPM, OAM or intensity modulation can beat SKM.
+
+## **4. How to put it into your repository**
+
+Extract the ZIP into the root of your XPOCK repository, preserving its directory structure.
+
+Then execute:
+
+```
+pip install -e .
+
+python -m pytest xpock/tests/test_master_experiment.py -q
+
+python xpock/examples/run_master_experiment.py --quick
+```
+
+The quick run is only an integration smoke test.
+
+For a more substantial research pilot:
+
+```
+python xpock/examples/run_master_experiment.py \
+  --candidate-limit 72 \
+  --top-k 3 \
+  --screening-trials-per-state 8 \
+  --validation-trials-per-state 50 \
+  --confirmation-trials-per-state 100 \
+  --seed 20261213
+```
+
+Remove `--candidate-limit 72` to evaluate all 648 candidates.
+
+## **5. Important limitations**
+
+I compiled the implementation and ran 20 tests successfully using test-double XPOCK nodes. I could not run a full integration test against your actual repository checkout.
+
+I also couldn't push the files to GitHub: the connected integration rejected branch creation with a 403 permission error. The bundle is ready to apply locally.
+
+The experiment remains computational research, not physical validation. In particular, PPM is an idealized timing reference, and the current XPOCK propagation model does not fully represent polarization-dependent atmospheric effects or real receiver hardware.
+
+**The goal is to finish with one independently confirmed, experimentally testable configuration—or evidence that another method is better.** No winner should be declared until the actual XPOCK experiment has run.
