@@ -36,7 +36,10 @@ from xpock.properties import (
 )
 from xpock.parameter_space import ParameterSpace, SweepConfig
 from xpock.analysis import WaveAnalyzer, MeasurableProperties
-from xpock.visualization import WaveVisualizer
+try:
+    from xpock.visualization import WaveVisualizer
+except ImportError:  # matplotlib not installed; visualization optional
+    WaveVisualizer = None
 from xpock.config import Config
 from xpock.validation import ValidationResult, validate_wave_event
 from xpock.engines_integration import (
