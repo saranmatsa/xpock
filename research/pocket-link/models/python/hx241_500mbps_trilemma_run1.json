@@ -1,0 +1,1332 @@
+{
+  "constants": {
+    "c_mps": 299792458.0,
+    "k_boltzmann": 1.380649e-23,
+    "temp_k": 290.0,
+    "earth_radius_m": 6371000.0
+  },
+  "targets": {
+    "range_km": 1000.0,
+    "capacity_bps": 500000000.0,
+    "latency_goal_ms": 20.0,
+    "latency_max_ms": 50.0
+  },
+  "phone_limits": {
+    "tx_power_typ_w": 0.2,
+    "tx_power_max_w": 1.0,
+    "antenna_gain_dbi": 0.0,
+    "antenna_size_m": 0.1
+  },
+  "a_required_tx_power_500m_at_1000km": [
+    {
+      "frequency_mhz": 100.0,
+      "bandwidth_mhz": 1.0,
+      "required_tx_power_w": 2.302806436971136e+149,
+      "required_tx_power_dbm": 1523.62,
+      "gap_vs_phone_max_w": 2.302806436971136e+149,
+      "gap_vs_phone_typ_w": 1.1514032184855679e+150,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 100.0,
+      "bandwidth_mhz": 10.0,
+      "required_tx_power_w": 792062379175899.1,
+      "required_tx_power_dbm": 178.99,
+      "gap_vs_phone_max_w": 792062379175899.1,
+      "gap_vs_phone_typ_w": 3960311895879495.5,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 100.0,
+      "bandwidth_mhz": 20.0,
+      "required_tx_power_w": 47210595.343745,
+      "required_tx_power_dbm": 106.74,
+      "gap_vs_phone_max_w": 47210595.343745,
+      "gap_vs_phone_typ_w": 236052976.718723,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 100.0,
+      "bandwidth_mhz": 100.0,
+      "required_tx_power_w": 218.082741,
+      "required_tx_power_dbm": 53.39,
+      "gap_vs_phone_max_w": 218.082741,
+      "gap_vs_phone_typ_w": 1090.413704,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 100.0,
+      "bandwidth_mhz": 1000.0,
+      "required_tx_power_w": 29.139622,
+      "required_tx_power_dbm": 44.64,
+      "gap_vs_phone_max_w": 29.139622,
+      "gap_vs_phone_typ_w": 145.698111,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 100.0,
+      "bandwidth_mhz": 10000.0,
+      "required_tx_power_w": 24.808617,
+      "required_tx_power_dbm": 43.95,
+      "gap_vs_phone_max_w": 24.808617,
+      "gap_vs_phone_typ_w": 124.043085,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 1.0,
+      "required_tx_power_w": 4.663183034866556e+150,
+      "required_tx_power_dbm": 1536.69,
+      "gap_vs_phone_max_w": 4.663183034866556e+150,
+      "gap_vs_phone_typ_w": 2.3315915174332777e+151,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 10.0,
+      "required_tx_power_w": 1.6039263178311978e+16,
+      "required_tx_power_dbm": 192.05,
+      "gap_vs_phone_max_w": 1.6039263178311978e+16,
+      "gap_vs_phone_typ_w": 8.019631589155989e+16,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 20.0,
+      "required_tx_power_w": 956014555.710832,
+      "required_tx_power_dbm": 119.8,
+      "gap_vs_phone_max_w": 956014555.710832,
+      "gap_vs_phone_typ_w": 4780072778.55416,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 100.0,
+      "required_tx_power_w": 4416.175501,
+      "required_tx_power_dbm": 66.45,
+      "gap_vs_phone_max_w": 4416.175501,
+      "gap_vs_phone_typ_w": 22080.877505,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 1000.0,
+      "required_tx_power_w": 590.07735,
+      "required_tx_power_dbm": 57.71,
+      "gap_vs_phone_max_w": 590.07735,
+      "gap_vs_phone_typ_w": 2950.386752,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 10000.0,
+      "required_tx_power_w": 502.374493,
+      "required_tx_power_dbm": 57.01,
+      "gap_vs_phone_max_w": 502.374493,
+      "gap_vs_phone_typ_w": 2511.872463,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 1.0,
+      "required_tx_power_w": 1.8652732139466226e+151,
+      "required_tx_power_dbm": 1542.71,
+      "gap_vs_phone_max_w": 1.8652732139466226e+151,
+      "gap_vs_phone_typ_w": 9.326366069733113e+151,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 10.0,
+      "required_tx_power_w": 6.415705271324793e+16,
+      "required_tx_power_dbm": 198.07,
+      "gap_vs_phone_max_w": 6.415705271324793e+16,
+      "gap_vs_phone_typ_w": 3.207852635662396e+17,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 20.0,
+      "required_tx_power_w": 3824058222.843329,
+      "required_tx_power_dbm": 125.83,
+      "gap_vs_phone_max_w": 3824058222.843329,
+      "gap_vs_phone_typ_w": 19120291114.216644,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 100.0,
+      "required_tx_power_w": 17664.702004,
+      "required_tx_power_dbm": 72.47,
+      "gap_vs_phone_max_w": 17664.702004,
+      "gap_vs_phone_typ_w": 88323.510022,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 1000.0,
+      "required_tx_power_w": 2360.309402,
+      "required_tx_power_dbm": 63.73,
+      "gap_vs_phone_max_w": 2360.309402,
+      "gap_vs_phone_typ_w": 11801.547009,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 10000.0,
+      "required_tx_power_w": 2009.497971,
+      "required_tx_power_dbm": 63.03,
+      "gap_vs_phone_max_w": 2009.497971,
+      "gap_vs_phone_typ_w": 10047.489853,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 1.0,
+      "required_tx_power_w": 7.461092855786004e+151,
+      "required_tx_power_dbm": 1548.73,
+      "gap_vs_phone_max_w": 7.461092855786004e+151,
+      "gap_vs_phone_typ_w": 3.730546427893002e+152,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 10.0,
+      "required_tx_power_w": 2.566282108529918e+17,
+      "required_tx_power_dbm": 204.09,
+      "gap_vs_phone_max_w": 2.566282108529918e+17,
+      "gap_vs_phone_typ_w": 1.283141054264959e+18,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 20.0,
+      "required_tx_power_w": 15296232891.373322,
+      "required_tx_power_dbm": 131.85,
+      "gap_vs_phone_max_w": 15296232891.373322,
+      "gap_vs_phone_typ_w": 76481164456.86661,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 100.0,
+      "required_tx_power_w": 70658.808017,
+      "required_tx_power_dbm": 78.49,
+      "gap_vs_phone_max_w": 70658.808017,
+      "gap_vs_phone_typ_w": 353294.040087,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 1000.0,
+      "required_tx_power_w": 9441.237607,
+      "required_tx_power_dbm": 69.75,
+      "gap_vs_phone_max_w": 9441.237607,
+      "gap_vs_phone_typ_w": 47206.188035,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 10000.0,
+      "required_tx_power_w": 8037.991882,
+      "required_tx_power_dbm": 69.05,
+      "gap_vs_phone_max_w": 8037.991882,
+      "gap_vs_phone_typ_w": 40189.959411,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 1.0,
+      "required_tx_power_w": 1.3264165076953762e+152,
+      "required_tx_power_dbm": 1551.23,
+      "gap_vs_phone_max_w": 1.3264165076953762e+152,
+      "gap_vs_phone_typ_w": 6.632082538476881e+152,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 10.0,
+      "required_tx_power_w": 4.562279304053224e+17,
+      "required_tx_power_dbm": 206.59,
+      "gap_vs_phone_max_w": 4.562279304053224e+17,
+      "gap_vs_phone_typ_w": 2.2811396520266117e+18,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 20.0,
+      "required_tx_power_w": 27193302917.99701,
+      "required_tx_power_dbm": 134.34,
+      "gap_vs_phone_max_w": 27193302917.99701,
+      "gap_vs_phone_typ_w": 135966514589.98505,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 100.0,
+      "required_tx_power_w": 125615.658698,
+      "required_tx_power_dbm": 80.99,
+      "gap_vs_phone_max_w": 125615.658698,
+      "gap_vs_phone_typ_w": 628078.293488,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 1000.0,
+      "required_tx_power_w": 16784.422413,
+      "required_tx_power_dbm": 72.25,
+      "gap_vs_phone_max_w": 16784.422413,
+      "gap_vs_phone_typ_w": 83922.112063,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 10000.0,
+      "required_tx_power_w": 14289.763346,
+      "required_tx_power_dbm": 71.55,
+      "gap_vs_phone_max_w": 14289.763346,
+      "gap_vs_phone_typ_w": 71448.81673,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 1.0,
+      "required_tx_power_w": 7.74664085397057e+152,
+      "required_tx_power_dbm": 1558.89,
+      "gap_vs_phone_max_w": 7.74664085397057e+152,
+      "gap_vs_phone_typ_w": 3.873320426985285e+153,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 10.0,
+      "required_tx_power_w": 2.66449784354772e+18,
+      "required_tx_power_dbm": 214.26,
+      "gap_vs_phone_max_w": 2.66449784354772e+18,
+      "gap_vs_phone_typ_w": 1.33224892177386e+19,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 20.0,
+      "required_tx_power_w": 158816442736.357,
+      "required_tx_power_dbm": 142.01,
+      "gap_vs_phone_max_w": 158816442736.357,
+      "gap_vs_phone_typ_w": 794082213681.7849,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 100.0,
+      "required_tx_power_w": 733630.340033,
+      "required_tx_power_dbm": 88.65,
+      "gap_vs_phone_max_w": 733630.340033,
+      "gap_vs_phone_typ_w": 3668151.700164,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 1000.0,
+      "required_tx_power_w": 98025.689229,
+      "required_tx_power_dbm": 79.91,
+      "gap_vs_phone_max_w": 98025.689229,
+      "gap_vs_phone_typ_w": 490128.446145,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 10000.0,
+      "required_tx_power_w": 83456.187319,
+      "required_tx_power_dbm": 79.21,
+      "gap_vs_phone_max_w": 83456.187319,
+      "gap_vs_phone_typ_w": 417280.936596,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 24000.0,
+      "bandwidth_mhz": 1.0,
+      "required_tx_power_w": 1.3264165076953762e+154,
+      "required_tx_power_dbm": 1571.23,
+      "gap_vs_phone_max_w": 1.3264165076953762e+154,
+      "gap_vs_phone_typ_w": 6.63208253847688e+154,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 24000.0,
+      "bandwidth_mhz": 10.0,
+      "required_tx_power_w": 4.5622793040532234e+19,
+      "required_tx_power_dbm": 226.59,
+      "gap_vs_phone_max_w": 4.5622793040532234e+19,
+      "gap_vs_phone_typ_w": 2.2811396520266115e+20,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 24000.0,
+      "bandwidth_mhz": 20.0,
+      "required_tx_power_w": 2719330291799.701,
+      "required_tx_power_dbm": 154.34,
+      "gap_vs_phone_max_w": 2719330291799.701,
+      "gap_vs_phone_typ_w": 13596651458998.506,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 24000.0,
+      "bandwidth_mhz": 100.0,
+      "required_tx_power_w": 12561565.869764,
+      "required_tx_power_dbm": 100.99,
+      "gap_vs_phone_max_w": 12561565.869764,
+      "gap_vs_phone_typ_w": 62807829.348821,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 24000.0,
+      "bandwidth_mhz": 1000.0,
+      "required_tx_power_w": 1678442.241258,
+      "required_tx_power_dbm": 92.25,
+      "gap_vs_phone_max_w": 1678442.241258,
+      "gap_vs_phone_typ_w": 8392211.206289,
+      "feasible_on_phone": false
+    },
+    {
+      "frequency_mhz": 24000.0,
+      "bandwidth_mhz": 10000.0,
+      "required_tx_power_w": 1428976.334599,
+      "required_tx_power_dbm": 91.55,
+      "gap_vs_phone_max_w": 1428976.334599,
+      "gap_vs_phone_typ_w": 7144881.672995,
+      "feasible_on_phone": false
+    }
+  ],
+  "b_required_bandwidth_500m_at_1000km": [
+    {
+      "frequency_mhz": 450.0,
+      "tx_power_w": 1.0,
+      "required_bandwidth_hz": 10000000000000.0,
+      "required_bandwidth_ghz": 10000.0,
+      "gap_vs_cellular_bw_20mhz": 500000.0
+    },
+    {
+      "frequency_mhz": 900.0,
+      "tx_power_w": 1.0,
+      "required_bandwidth_hz": 10000000000000.0,
+      "required_bandwidth_ghz": 10000.0,
+      "gap_vs_cellular_bw_20mhz": 500000.0
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "tx_power_w": 1.0,
+      "required_bandwidth_hz": 10000000000000.0,
+      "required_bandwidth_ghz": 10000.0,
+      "gap_vs_cellular_bw_20mhz": 500000.0
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "tx_power_w": 1.0,
+      "required_bandwidth_hz": 10000000000000.0,
+      "required_bandwidth_ghz": 10000.0,
+      "gap_vs_cellular_bw_20mhz": 500000.0
+    }
+  ],
+  "c_max_range_for_500mbps": [
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 14.463811,
+      "vs_1000km_factor": 69.14,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 32.342065,
+      "vs_1000km_factor": 30.92,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 6729.640052,
+      "vs_1000km_factor": 0.15,
+      "achieves_1000km": true
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 15047.932621,
+      "vs_1000km_factor": 0.07,
+      "achieves_1000km": true
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 7.231906,
+      "vs_1000km_factor": 138.28,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 16.171033,
+      "vs_1000km_factor": 61.84,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 3364.820026,
+      "vs_1000km_factor": 0.3,
+      "achieves_1000km": true
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 7523.96631,
+      "vs_1000km_factor": 0.13,
+      "achieves_1000km": true
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 3.615953,
+      "vs_1000km_factor": 276.55,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 8.085516,
+      "vs_1000km_factor": 123.68,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 1682.410013,
+      "vs_1000km_factor": 0.59,
+      "achieves_1000km": true
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 3761.983155,
+      "vs_1000km_factor": 0.27,
+      "achieves_1000km": true
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 0.0,
+      "vs_1000km_factor": null,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 2.711965,
+      "vs_1000km_factor": 368.74,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 6.064137,
+      "vs_1000km_factor": 164.9,
+      "achieves_1000km": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 0.2,
+      "max_range_km": 1261.80751,
+      "vs_1000km_factor": 0.79,
+      "achieves_1000km": true
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 1.0,
+      "max_range_km": 2821.487366,
+      "vs_1000km_factor": 0.35,
+      "achieves_1000km": true
+    }
+  ],
+  "d_max_throughput_at_1000km": [
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.18953105,
+      "utilization_vs_500m": 0.0003790621,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.76720125,
+      "utilization_vs_500m": 0.0015344025,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 3.00353902,
+      "utilization_vs_500m": 0.006007078,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.20113562,
+      "utilization_vs_500m": 0.0004022712,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.97875696,
+      "utilization_vs_500m": 0.0019575139,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 7.67201247,
+      "utilization_vs_500m": 0.0153440249,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.20183666,
+      "utilization_vs_500m": 0.0004036733,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.99535405,
+      "utilization_vs_500m": 0.0019907081,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 8.6801782,
+      "utilization_vs_500m": 0.0173603564,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.2024022,
+      "utilization_vs_500m": 0.0004048044,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 1.00918329,
+      "utilization_vs_500m": 0.0020183666,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 9.78756964,
+      "utilization_vs_500m": 0.0195751393,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.20253003,
+      "utilization_vs_500m": 0.0004050601,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 1.01236594,
+      "utilization_vs_500m": 0.0020247319,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 450.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 10.0918329,
+      "utilization_vs_500m": 0.0201836658,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.0497677,
+      "utilization_vs_500m": 9.95354e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.23326376,
+      "utilization_vs_500m": 0.0004665275,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 1.46200631,
+      "utilization_vs_500m": 0.0029240126,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.05054741,
+      "utilization_vs_500m": 0.0001010948,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.25098441,
+      "utilization_vs_500m": 0.0005019688,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 2.33263756,
+      "utilization_vs_500m": 0.0046652751,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.05059168,
+      "utilization_vs_500m": 0.0001011834,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.25207599,
+      "utilization_vs_500m": 0.000504152,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 2.42682381,
+      "utilization_vs_500m": 0.0048536476,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.05062718,
+      "utilization_vs_500m": 0.0001012544,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.25295841,
+      "utilization_vs_500m": 0.0005059168,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 2.50984412,
+      "utilization_vs_500m": 0.0050196882,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.05063517,
+      "utilization_vs_500m": 0.0001012703,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.25315809,
+      "utilization_vs_500m": 0.0005063162,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 900.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 2.52958409,
+      "utilization_vs_500m": 0.0050591682,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.0126038,
+      "utilization_vs_500m": 2.52076e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.06194593,
+      "utilization_vs_500m": 0.0001238919,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.5247939,
+      "utilization_vs_500m": 0.0010495878,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.01265346,
+      "utilization_vs_500m": 2.53069e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.06315663,
+      "utilization_vs_500m": 0.0001263133,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.61945929,
+      "utilization_vs_500m": 0.0012389186,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.01265624,
+      "utilization_vs_500m": 2.53125e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.06322575,
+      "utilization_vs_500m": 0.0001264515,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.62610831,
+      "utilization_vs_500m": 0.0012522166,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.01265846,
+      "utilization_vs_500m": 2.53169e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.0632812,
+      "utilization_vs_500m": 0.0001265624,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.63156634,
+      "utilization_vs_500m": 0.0012631327,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.01265896,
+      "utilization_vs_500m": 2.53179e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.06329369,
+      "utilization_vs_500m": 0.0001265874,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 1800.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.63281195,
+      "utilization_vs_500m": 0.0012656239,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.00710318,
+      "utilization_vs_500m": 1.42064e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.03517126,
+      "utilization_vs_500m": 7.03425e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.31821215,
+      "utilization_vs_500m": 0.0006364243,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.00711894,
+      "utilization_vs_500m": 1.42379e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.03555962,
+      "utilization_vs_500m": 7.11192e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.35171258,
+      "utilization_vs_500m": 0.0007034252,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.00711982,
+      "utilization_vs_500m": 1.42396e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.03558153,
+      "utilization_vs_500m": 7.11631e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.35385611,
+      "utilization_vs_500m": 0.0007077122,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.00712052,
+      "utilization_vs_500m": 1.4241e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.03559909,
+      "utilization_vs_500m": 7.11982e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.3555962,
+      "utilization_vs_500m": 0.0007111924,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.00712068,
+      "utilization_vs_500m": 1.42414e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.03560304,
+      "utilization_vs_500m": 7.12061e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 2400.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.35599088,
+      "utilization_vs_500m": 0.0007119818,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.00121872,
+      "utilization_vs_500m": 2.4374e-06,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.00608335,
+      "utilization_vs_500m": 1.21667e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 1.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.05970914,
+      "utilization_vs_500m": 0.0001194183,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.00121919,
+      "utilization_vs_500m": 2.4384e-06,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.00609491,
+      "utilization_vs_500m": 1.21898e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 10.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.06083353,
+      "utilization_vs_500m": 0.0001216671,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.00121921,
+      "utilization_vs_500m": 2.4384e-06,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.00609555,
+      "utilization_vs_500m": 1.21911e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 20.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.06089765,
+      "utilization_vs_500m": 0.0001217953,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.00121923,
+      "utilization_vs_500m": 2.4385e-06,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.00609607,
+      "utilization_vs_500m": 1.21921e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 100.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.06094909,
+      "utilization_vs_500m": 0.0001218982,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 0.2,
+      "capacity_mbps": 0.00121924,
+      "utilization_vs_500m": 2.4385e-06,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 1.0,
+      "capacity_mbps": 0.00609618,
+      "utilization_vs_500m": 1.21924e-05,
+      "meets_500m": false
+    },
+    {
+      "frequency_mhz": 5800.0,
+      "bandwidth_mhz": 1000.0,
+      "tx_power_w": 10.0,
+      "capacity_mbps": 0.06096068,
+      "utilization_vs_500m": 0.0001219214,
+      "meets_500m": false
+    }
+  ],
+  "e_latency_and_f_horizon": {
+    "propagation_delay_1000km_one_way_ms": 3.336,
+    "propagation_delay_1000km_rtt_ms": 6.671,
+    "meets_latency_goal_20ms": true,
+    "meets_latency_max_50ms": true,
+    "latency_binding_constraint": "No \u2014 propagation delay 3.3 ms is within budget; capacity is the binding constraint",
+    "earth_horizon_km_phone_1_5m": 8.74,
+    "los_possible_at_1000km": false,
+    "earth_blocks_los_at_1000km": true,
+    "note": "At 1,000 km Earth curvature blocks direct line of sight between two phones at ~1.5 m height (horizon ~8.7 km). No relay/satellite allowed under the constraints."
+  },
+  "g_trilemma": {
+    "target_range_km": 1000.0,
+    "target_capacity_mbps": 500.0,
+    "target_latency_max_ms": 50.0,
+    "trilemma": {
+      "1000km_and_500ms_latency": "YES \u2014 propagation delay 3.3 ms one-way at 1,000 km",
+      "500mbps_and_50ms_latency": "YES at short range only \u2014 e.g. at 1 m, 900 MHz, 20 MHz, 0.2 W: 614.18 Mbps",
+      "1000km_and_500mbps": "NO \u2014 capacity at 1,000 km (900 MHz, 20 MHz, 0.2 W): 0.050592 Mbps (0.010118% of target)"
+    },
+    "capacity_examples_mbps": {
+      "1m_900mhz_20mhz_0.2W": 614.175,
+      "1km_900mhz_20mhz_0.2W": 215.5601,
+      "1000km_900mhz_20mhz_0.2W": 0.05059168
+    },
+    "conclusion": "All three targets simultaneously: impossible with internal smartphone hardware. Achieving any two requires sacrificing the third."
+  },
+  "h_honest_gap": {
+    "for_500mbps_at_1000km": {
+      "at_450mhz_1gbw_required_tx_w": 590.077,
+      "at_450mhz_1gbw_required_tx_dbm": 57.71,
+      "at_900mhz_20mhz_required_tx_w": 3824058222.843,
+      "at_900mhz_20mhz_required_tx_dbm": 125.83,
+      "phone_max_tx_w": 1.0,
+      "power_gap_vs_phone_max": 3824058222.84,
+      "at_900mhz_1w_required_bandwidth_hz": 10000000000000.0,
+      "at_900mhz_1w_required_bandwidth_ghz": 10000.0,
+      "cellular_bw_20mhz": 20000000.0,
+      "bandwidth_gap_vs_20mhz": 500000.0
+    },
+    "conclusion": "Required TX power 590 W\u20133.8 GW (depending on BW/freq) vs phone max 0.2 W \u2014 gap of 3,000x\u201319,000,000x. Required bandwidth hundreds of GHz vs ~20 MHz cellular. Neither is available on a smartphone."
+  }
+}
