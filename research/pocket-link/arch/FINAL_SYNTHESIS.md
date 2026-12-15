@@ -20,6 +20,11 @@ This is a rigorous computational finding, not an excuse. All models, parameters,
 | HYP-08 | Water-based (EM/acoustic/seismic) | **Rejected (falsified)** | Sea water opaque; acoustic 152 kbps at 1,000 km + 11-min latency + prohibited transducers |
 | HYP-09 | Multi-hop store-and-forward | **Rejected** | Per-hop reliability 3.7×10⁻⁶ → e2e ≈0; throughput bottlenecked at 0.05 Mbps |
 | HYP-10 | Unconventional (gravitational/neutrino/quantum) | **Rejected** | Requires km-scale/accelerator hardware; no-FTL theorem |
+| HYP-11 | Resonant inductive coupling (car-key/PKE analogy) | Supported, short-range only | Max range 7.65 cm phone-phone; ~1 m car-scale; Q-boost cannot overcome 1/d³ |
+| HYP-12 | Water conduction/EM at 50–100 km | Rejected for bare hardware | m² electrodes + ground return needed; EM needs km-scale antenna |
+| HYP-13 | Water deep-dive (EM/acoustic/seismic/body) | **Rejected (falsified)** | All water types: 0 Mbps at 1,000 km; no continuous water column between pocketed phones; body tissue opaque |
+| HYP-14 | Car-key/PKE field-interaction analogy | Verified physics, cm-to-meter | 125 kHz LF; wavelength 2.4 km; coupling 1/d³; max phone-phone 7.65 cm |
+| HYP-15 | Trilemma (all three targets simultaneously) | **Rejected (falsified)** | Required TX power 590 W–3.8 GW vs 0.2 W phone max; required BW ~10 THz vs 20 MHz |
 
 ## Achievable envelope (computed, not assumed)
 
@@ -99,6 +104,21 @@ To achieve 1,000 km / 500 Mbps / <20 ms, one or more of the following is require
 
 **Recommendation:** The target architecture should be re-scoped:
 - Short-range (1–10 cm) pocket-proximity communication via magnetic NFMI (HYP-01) and/or capacitive body coupling (HYP-03) — physically viable, simulation-supported, requires physical validation.
-- Long-range networking must use infrastructure (cell towers, satellites, fiber) — which violates the "no relay / no existing network" constraint, or the range/throughput targets must be reduced by orders of magnitude.
+- Long-range networking must use infrastructure (cell towers, satellites,
+  fiber) — which violates the "no relay / no existing network" constraint, or
+  the range/throughput targets must be reduced by orders of magnitude.
+
+## Key files
+
+- `models/python/hx241_500mbps_farfield.py` + `_run1.json` — Far-field EM Friis/Shannon at targets
+- `models/python/hx241_500mbps_nearfield.py` + `_run1.json` — Near-field magnetic 1/d³ + car-key/PKE analogy
+- `models/python/hx241_500mbps_water.py` + `_run1.json` — Water EM/acoustic/seismic deep-dive
+- `models/python/hx241_500mbps_carkey_pke.py` + `_run1.json` — Car-key/PKE 125 kHz LF inductive coupling
+- `models/python/hx241_500mbps_multihop.py` + `_run1.json` — Multi-hop reliability/throughput/latency vs hops
+- `models/python/hx241_500mbps_trilemma.py` + `_run1.json` — Trilemma + achievable envelope
+- `docs/HYPOTHESIS_13_water_deep.md` — Water hypothesis doc
+- `docs/HYPOTHESIS_14_car_key_pke.md` — Car-key/PKE hypothesis doc
+- `docs/HYPOTHESIS_15_trilemma.md` — Trilemma hypothesis doc
+- `docs/HYPOTHESIS_06_*` through `HYPOTHESIS_12_*` — Prior hypothesis docs (10 Mbps target)
 
 All hypotheses, models, code, parameters, seeds, outputs, and falsifications are preserved in `research/pocket-link/` on branch `mission/smartphone-pocket-link`, committed and pushed to `https://github.com/saranmatsa/xpock.git`.
